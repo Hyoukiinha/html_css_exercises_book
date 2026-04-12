@@ -1,0 +1,143 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff0f5;
+    color: #444;
+    line-height: 1.6;
+    padding: 40px 80px;
+}
+
+/* Container */
+body > * {
+    max-width: 750px;
+    margin: 0 auto 20px auto;
+}
+
+/* Títulos */
+h1 {
+    font-size: 2.3rem;
+    color: #ff6f91;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #ff85a2;
+    background: #ffe4ec;
+    padding: 8px 12px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/* Parágrafos */
+p {
+    margin: 10px 0;
+}
+
+/* Links */
+a {
+    color: #ff6f91;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Address */
+address {
+    background: #fff;
+    padding: 10px;
+    border-radius: 12px;
+    border: 2px dashed #ffc0cb;
+    font-style: normal;
+     margin: 20px 0;
+}
+
+/* Destaques */
+strong {
+    color: #ff4d6d;
+}
+
+em {
+    color: #ff85a2;
+}
+
+i {
+    color: #ff9bb3;
+}
+
+/* Abreviações */
+abbr {
+    border-bottom: 2px dotted #ffb6c1;
+    cursor: help;
+}
+
+/* Citações */
+blockquote {
+    background: #fff;
+    border-left: 5px solid #ffb6c1;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 12px;
+    font-style: italic;
+}
+
+/* Linha */
+hr {
+    border: none;
+    height: 2px;
+    background: #ffc0cb;
+    margin: 25px 0;
+    border-radius: 10px;
+}
+
+/* Inserido / deletado */
+ins {
+    color: #ff4d6d;
+    background: #ffe4ec;
+    padding: 2px 5px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+del {
+    color: #999;
+}
+
+/* Preço antigo */
+s {
+    color: #bbb;
+}
+
+/* Sup/Sub */
+sup, sub {
+    font-size: 0.75em;
+    color: #999;
+}
+
+/* Cite */
+cite {
+    color: #d66ba0;
+}
+
+/* Pequeno efeito fofinho */
+p, address, blockquote {
+    transition: 0.2s;
+}
+
+p:hover, address:hover, blockquote:hover {
+    transform: scale(1.01);
+}
